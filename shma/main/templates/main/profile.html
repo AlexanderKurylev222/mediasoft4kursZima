@@ -1,0 +1,80 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Личный кабинет</title>
+  <link rel="stylesheet" href="{% static 'css/profile.css' %}">
+</head>
+<body>
+  <header>
+    <div class="navbar">
+      <div class="logo">
+        <img src="{% static 'img/logo.png' %}" alt="Логотип">
+      </div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="{% url 'main_page' %}">Главная</a></li>
+          <li><a href="{% url 'corzina' %}">Корзина</a></li>
+          <li><a href="{% url 'dostavka' %}">Доставка</a></li>
+          <li><a href="{% url 'ocompanii' %}">О компании</a></li>
+          <li><a href="{% url 'vacansii' %}">Вакансии</a></li>
+          <li><a href="{% url 'submit_question' %}">Поддержка</a></li>
+          <li><a href="{% url 'view_questions' %}">Ваши обращения</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="form-section">
+      <h2>Личный кабинет</h2>
+      <p>Добро пожаловать, {{ user.username }}!</p>
+      <p>Ваш email: {{ user.email }}</p>
+      <p>Ваш номер телефона: {{ user.phone_number }}</p>
+
+      <a href="{% url 'register' %}" class="logout-button">Выйти</a>
+
+      {% if user.is_superuser %}
+        <a href="/admin/" class="admin-button">Перейти в админ-панель</a>
+      {% endif %}
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-column">
+        <h3>О компании</h3>
+        <ul>
+          <li><a href="#">Информация</a></li>
+          <li><a href="#">Магазины</a></li>
+          <li><a href="#">Вакансии</a></li>
+          <li><a href="#">Партнерам</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Покупателям</h3>
+        <ul>
+          <li><a href="#">Программа лояльности</a></li>
+          <li><a href="#">Подарочные карты</a></li>
+          <li><a href="#">Акции</a></li>
+          <li><a href="#">Вопросы и ответы</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Правовая информация</h3>
+        <ul>
+          <li><a href="#">Пользовательское соглашение</a></li>
+          <li><a href="#">Политика обработки персональных данных</a></li>
+          <li><a href="#">Согласие на обработку персональных данных</a></li>
+          <li><a href="#">Горячая линия</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2025 ГастроМир. Все права защищены.
+    </div>
+  </footer>
+</body>
+</html>

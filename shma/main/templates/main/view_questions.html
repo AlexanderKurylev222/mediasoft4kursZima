@@ -1,0 +1,43 @@
+<!-- view_questions.html -->
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Просмотр вопросов</title>
+    <link rel="stylesheet" href="{% static 'css/view_questions.css' %}">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="{% url 'main_page' %}">Главная</a></li>
+                <li><a href="{% url 'view_questions' %}">Просмотр вопросов</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="question-list">
+            <h2>Вопросы пользователей</h2>
+            {% for question in questions %}
+                <div class="question-item">
+                    <p><strong>ФИО:</strong> {{ question.full_name }}</p>
+                    <p><strong>Номер телефона:</strong> {{ question.phone_number }}</p>
+                    <p><strong>Вопрос:</strong> {{ question.question }}</p>
+                    {% if question.file %}
+                        <p><strong>Прикрепленный файл:</strong> <a href="{{ question.file.url }}" target="_blank">Скачать</a></p>
+                    {% endif %}
+                </div>
+            {% empty %}
+                <p>Вопросы отсутствуют.</p>
+            {% endfor %}
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Gastromir. Все права защищены.</p>
+    </footer>
+</body>
+</html>

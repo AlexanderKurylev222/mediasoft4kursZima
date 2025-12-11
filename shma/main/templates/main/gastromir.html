@@ -1,0 +1,166 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Магазин</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+  <header> 
+    <div>
+      <img src="{% static 'img/logo.png' %}" alt="Логотип" class="logo">
+    </div>
+    <nav>
+      <a href="{% url 'main_page' %}">Главная</a>
+      <a href="{% url 'ocompanii' %}">О компании</a>
+      <a href="{% url 'vacansii' %}">Вакансии</a>
+      <a href="{% url 'dostavka' %}">Доставка</a>
+      <a href="{% url 'submit_question' %}">Техническая поддержка</a>
+      <a href="{% url 'dashboard' %}">Личный кабинет</a>
+      <a href="{% url 'corzina' %}">Корзина</a>
+      <a href="{% url 'view_questions' %}">Ваши обращения</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h2 class="section-title">Наши новинки</h2>
+    <div class="product-grid">
+      <div class="product">
+        <img src="{% static 'img/sous1.png' %}" alt="Соус">
+        <div class="product-title">Соус Heinz Барбекю, 200 г</div>
+        <div class="product-price">119,99₽</div>
+      </div>
+      <div class="product">
+        <img src="{% static 'img/sous2.png' %}" alt="Соус">
+        <div class="product-title">Сырный соус Heinz, 200 г</div>
+        <div class="product-price">119,99₽</div>
+      </div>
+      <div class="product">
+        <img src="{% static 'img/sous3.png' %}" alt="Соус">
+        <div class="product-title">Сырный соус Heinz, 200 г</div>
+        <div class="product-price">119,99₽</div>
+      </div>
+      <div class="product">
+        <img src="{% static 'img/sous4.png' %}" alt="Соус">
+        <div class="product-title">Сырный соус Heinz, 200 г</div>
+        <div class="product-price">119,99₽</div>
+      </div>
+    </div>
+  
+    <div class="product2233">
+      <h2 class="section-title">С наших полей</h2>
+      <div class="product-grid green-section">
+        <div class="product">
+          <img src="{% static 'img/petryshka.png' %}" alt="Петрушка">
+          <div class="product-title">Петрушка, 100 г</div>
+          <div class="product-price">30,99₽</div>
+        </div>
+        <div class="product">
+          <img src="{% static 'img/banan.png' %}"alt="Банан">
+          <div class="product-title">Банан, 1 шт</div>
+          <div class="product-price">17,99₽</div>
+        </div>
+        <div class="product">
+          <img src="{% static 'img/ycrop.png' %}" alt="Укроп">
+          <div class="product-title">Укроп, 30 г</div>
+          <div class="product-price">74,99₽</div>
+        </div>
+        <div class="product">
+          <img src="{% static 'img/capysta.png' %}" alt="Капуста">
+          <div class="product-title">Салат Айсберг, 1шт, 200г</div>
+          <div class="product-price">150,99₽</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="product2234">
+      <h2 class="section-title">Напитки</h2>
+      <div class="product-grid yellow-section">
+        <div class="product">
+          <img src="{% static 'img/steclofanta.png' %}" alt="Апельсин">
+          <div class="product-title">Напиток Добрый Апельсин 0.25 л, 12 шт.</div>
+          <div class="product-price">1230,99₽</div>
+        </div>
+        <div class="product">
+          <img src="{% static 'img/steclosprite.png' %}" alt="Лимон">
+          <div class="product-title">Напиток Добрый Лимон 0.25 л, 12 шт.</div>
+          <div class="product-price">1230,99₽</div>
+        </div>
+        <div class="product">
+          <img src="{% static 'img/fanta.png' %}" alt="Апельсин">
+          <div class="product-title">Напиток Добрый Апельсин 0.33 л, 12 шт.</div>
+          <div class="product-price">1230,99₽</div>
+        </div>
+        <div class="product">
+          <img src="{% static 'img/steclocola.png' %}" alt="Кола">
+          <div class="product-title">Напиток Добрый Кола 0.33 л, 12 шт.</div>
+          <div class="product-price">1230,99₽</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="product2235">
+      <h2 class="section-title">Напитки</h2>
+      <div class="product-grid greeen-section">
+        <div class="product">
+          <img src="{% static 'img/ocorochok.png' %}" alt="Окорочок">
+          <div class="product-title">Окорочка гриль, 500г</div>
+          <div class="product-price">149,99₽</div>
+        </div>
+        <div class="product">
+          <img src="{% static 'img/pizza.png' %}" alt="Пицца">
+          <div class="product-title">Пицца “Времени года”, 120г</div>
+          <div class="product-price">62,99₽</div>
+        </div>
+        <div class="product">
+          <img src="{% static 'img/sirnic.png' %}" alt="сырник">
+          <div class="product-title">Сырники, 200г</div>
+          <div class="product-price">119,99₽</div>
+        </div>
+        <div class="product">
+          <img src="{% static 'img/sloika.png' %}" alt="Слойка">
+          <div class="product-title">Мини-слойка с клубничной начинкой, 24г</div>
+          <div class="product-price">10,99₽</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-column">
+        <h3>О компании</h3>
+        <ul>
+          <li><a href="#">Информация</a></li>
+          <li><a href="#">Магазины</a></li>
+          <li><a href="#">Вакансии</a></li>
+          <li><a href="#">Партнерам</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Покупателям</h3>
+        <ul>
+          <li><a href="#">Программа лояльности</a></li>
+          <li><a href="#">Подарочные карты</a></li>
+          <li><a href="#">Акции</a></li>
+          <li><a href="#">Вопросы и ответы</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Правовая информация</h3>
+        <ul>
+          <li><a href="#">Пользовательское соглашение</a></li>
+          <li><a href="#">Политика обработки персональных данных</a></li>
+          <li><a href="#">Согласие на обработку персональных данных</a></li>
+          <li><a href="#">Горячая линия</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2025 ГастроМир GastroMir.ru
+    </div>
+  </footer>
+</body>
+</html>

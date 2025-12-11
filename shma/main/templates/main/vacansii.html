@@ -1,0 +1,102 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вакансии</title>
+  <link rel="stylesheet" href="{% static 'css/vacansii.css' %}">
+</head>
+<body>
+  <header>
+    <div>
+      <img src="{% static 'img/logo.png' %}" alt="Логотип" class="logo">
+    </div>
+    <nav>
+      <a href="{% url 'main_page' %}">Главная</a>
+      <a href="{% url 'ocompanii' %}">О компании</a>
+      <a href="{% url 'vacansii' %}">Вакансии</a>
+      <a href="{% url 'dostavka' %}">Доставка</a>
+      <a href="{% url 'dashboard' %}">Личный кабинет</a>
+      <a href="{% url 'corzina' %}">Корзина</a>
+      <a href="{% url 'submit_question' %}">Поддержка</a>
+      <a href="{% url 'view_questions' %}">Ваши обращения</a>
+    </nav>
+  </header>
+
+  <div class="vacancies-section">
+    <div class="vacancies-info">
+      <h1>Работа в “ГастроМир”</h1>
+      <p>Сегодня откликнулось: <span style="color: #BC4749; font-weight: bold;">638 человек</span></p>
+      <div class="vacancy-tags">
+        <div class="vacancy-tag">В магазине</div>
+        <div class="vacancy-tag">Удалённо</div>
+        <div class="vacancy-tag">От 16 лет</div>
+        <div class="vacancy-tag">На производство</div>
+        <div class="vacancy-tag">Бухгалтером</div>
+        <div class="vacancy-tag">Все вакансии</div>
+        <div class="vacancy-tag">В доставке</div>
+        <div class="vacancy-tag">Запись на собеседование</div>
+      </div>
+    </div>
+
+    <div class="form-section">
+      <h2>Заполните анкету</h2>
+      <form>
+        <div class="form-group">
+          <label for="name">Фамилия Имя</label>
+          <input type="text" id="name" name="name" placeholder="Введите ваше имя">
+        </div>
+        <div class="form-group">
+          <label for="phone">Номер телефона</label>
+          <input type="tel" id="phone" name="phone" placeholder="Введите ваш телефон">
+        </div>
+        <div class="form-group">
+          <label for="city">Город</label>
+          <input type="text" id="city" name="city" placeholder="Введите ваш город">
+        </div>
+        <div class="form-checkbox">
+          <input type="checkbox" id="agreement" name="agreement">
+          <label for="agreement">Я даю согласие на обработку персональных данных</label>
+        </div>
+        <button type="submit" class="form-submit">Отправить</button>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-column">
+        <h3>О компании</h3>
+        <ul>
+          <li><a href="#">Информация</a></li>
+          <li><a href="#">Магазины</a></li>
+          <li><a href="#">Вакансии</a></li>
+          <li><a href="#">Партнерам</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Покупателям</h3>
+        <ul>
+          <li><a href="#">Программа лояльности</a></li>
+          <li><a href="#">Подарочные карты</a></li>
+          <li><a href="#">Акции</a></li>
+          <li><a href="#">Вопросы и ответы</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Правовая информация</h3>
+        <ul>
+          <li><a href="#">Пользовательское соглашение</a></li>
+          <li><a href="#">Политика обработки персональных данных</a></li>
+          <li><a href="#">Согласие на обработку персональных данных</a></li>
+          <li><a href="#">Горячая линия</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2025 ГастроМир GastroMir.ru
+    </div>
+  </footer>
+</body>
+</html>

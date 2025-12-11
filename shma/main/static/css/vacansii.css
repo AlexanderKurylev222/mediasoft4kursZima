@@ -1,0 +1,221 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #F2E8CF;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  
+  header {
+    background-color: #BC4749;
+    padding: 20px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  header .logo {
+    max-height: 60px;
+  }
+  
+  header nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+  }
+  
+  header nav a:hover {
+    text-decoration: underline;
+  }
+  
+  main {
+    flex: 1; /* Заполняет всё доступное пространство */
+  }
+  
+  .vacancies-section {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    align-items: flex-start;
+    gap: 20px;
+  }
+  
+  .vacancies-info {
+    width: 60%;
+  }
+  
+  .vacancies-info h1 {
+    font-size: 2em;
+    margin-bottom: 10px;
+    color: #BC4749;
+  }
+  
+  .vacancies-info p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+    color: #333;
+  }
+  
+  .vacancy-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  
+  .vacancy-tag {
+    background-color: #6A994E;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    text-align: center;
+    cursor: pointer;
+  }
+  
+  .vacancy-tag:hover {
+    background-color: #538D4E;
+  }
+  
+  .form-section {
+    width: 35%;
+    background-color: #FFF6E0;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .form-section h2 {
+    font-size: 1.5em;
+    margin-bottom: 20px;
+    color: #BC4749;
+  }
+  
+  .form-group {
+    margin-bottom: 15px;
+  }
+  
+  .form-group label {
+    display: block;
+    font-size: 1em;
+    margin-bottom: 5px;
+    color: #333;
+  }
+  
+  .form-group input[type="text"],
+  .form-group input[type="tel"] {
+    width: 100%;
+    padding: 10px;
+    font-size: 1em;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  .form-group input:focus {
+    outline: none;
+    border-color: #BC4749;
+  }
+  
+  .form-checkbox {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+  }
+  
+  .form-checkbox input[type="checkbox"] {
+    margin-right: 10px;
+  }
+  
+  .form-checkbox label {
+    font-size: 0.9em;
+    color: #333;
+  }
+  
+  .form-submit {
+    width: 100%;
+    padding: 10px;
+    font-size: 1em;
+    background-color: #BC4749;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .form-submit:hover {
+    background-color: #A63A3B;
+  }
+  
+  footer {
+    background-color: #BC4749;
+    color: white;
+    padding: 20px 0;
+    font-size: 14px;
+    margin-top: auto; /* Фиксирует футер снизу */
+  }
+  
+  .footer-container {
+    display: flex;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .footer-column {
+    flex: 1;
+  }
+  
+  .footer-column h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+  
+  .footer-column ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .footer-column ul li {
+    margin-bottom: 5px;
+  }
+  
+  .footer-column ul li a {
+    color: white;
+    text-decoration: none;
+  }
+  
+  .footer-column ul li a:hover {
+    text-decoration: underline;
+  }
+  
+  .footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 12px;
+    color: white;
+  }
+  
+  /* Медиазапросы для адаптации */
+  @media (max-width: 768px) {
+    .vacancies-section {
+      flex-direction: column; /* Расположить блоки вертикально */
+      align-items: center;
+    }
+  
+    .vacancies-info {
+      width: 100%;
+    }
+  
+    .form-section {
+      width: 100%;
+      margin-top: 20px; /* Добавить отступ сверху */
+    }
+  }
+  
